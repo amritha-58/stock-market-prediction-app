@@ -1,0 +1,14 @@
+venv/
+*.json
+*.csv
+*.pdf
+*.png
+!image/*.png
+logs/
+*.log
+custom_cache/
+*.db
+.env
+.DS_Store
+Thumbs.db
+__pycache__/

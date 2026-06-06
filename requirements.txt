@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+plotly
+yfinance==0.2.61
+scikit-learn
+xgboost==1.7.6
+nltk
+python-dateutil
+requests
+python-dotenv
+beautifulsoup4
+scipy
+shap
